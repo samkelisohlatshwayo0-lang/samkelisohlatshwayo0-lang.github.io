@@ -2,8 +2,8 @@
   "name": "PriceWise",
   "short_name": "PriceWise",
   "description": "Shop smart. Save more",
-  "start_url": "/Pricewise/",
-  "scope": "/Pricewise/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#111111",
@@ -34,5 +34,5 @@
     "business",
     "shopping"
   ],
-  "id": "/Pricewise/"
+  "id": "/"
 }
